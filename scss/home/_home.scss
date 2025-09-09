@@ -1,0 +1,224 @@
+@use "../common";
+@use "../variable";
+.home {
+  overflow: hidden;
+  background: url("../../assets/image/bg.jpg") no-repeat center center;
+  background-size: cover;
+  min-height: calc(100dvh - 48px);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  .container {
+    @include common.flex-center;
+    flex: 1;
+  }
+  .point {
+    position: absolute;
+    top: 2.1rem;
+    left: 3.3rem;
+    @include common.flex-center;
+    gap: 13px;
+    background-color: variable.$color-white;
+    border-radius: variable.$radius-arounded;
+    padding: 0.9rem 1rem;
+
+    .point_img {
+      width: 2.2rem;
+    }
+    span {
+      font-size: variable.$font-size-medium;
+      line-height: 100%;
+      color: variable.$grayscale-black;
+    }
+  }
+}
+.timer {
+  position: absolute;
+  top: 3.2rem;
+  right: 3.2rem;
+  @include common.flex-center;
+  align-items: flex-end;
+  gap: variable.$gap-small;
+  .timer_msg {
+    padding: variable.$padding-xsmall variable.$padding-small;
+    border-radius: variable.$radius-xsmall;
+    background-color: variable.$color-white;
+    font-size: variable.$font-size-xsmall;
+  }
+  .timer_img {
+    width: 12rem;
+  }
+}
+
+.contents {
+  @include common.flex-center;
+  position: relative;
+  container-type: inline-size;
+  width: 58.5%;
+  max-width: 702px;
+  @include common.media(lg) {
+    width: calc(100vw - 32px);
+  }
+}
+.kc_area {
+  @include common.flex-center;
+  width: 100%;
+
+  z-index: 0;
+  .group_button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    gap: 0.8rem;
+    border-radius: variable.$radius-large;
+    background-color: variable.$color-white;
+    width: 17.6rem;
+    aspect-ratio: 1/1;
+    margin-top: -5.2rem;
+    min-width: 17.6rem;
+    box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.25);
+    .group_button-img {
+      width: 6.4rem;
+    }
+    h3 {
+      font-size: 1.8rem;
+      line-height: 100%;
+      letter-spacing: -0.4px;
+      color: variable.$grayscale-black;
+      font-weight: bold;
+    }
+    .badge {
+      border-radius: variable.$radius-arounded;
+      padding: variable.$padding-xsmall variable.$padding-small;
+      width: 6.4rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: variable.$color-success-dark;
+      color: variable.$color-white;
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translate(-50%, 50%);
+      font-size: 2.4rem;
+      font-weight: bold;
+      line-height: 100%;
+      letter-spacing: -0.4px;
+    }
+  }
+  .kc_area-kangchi {
+    @include common.flex-center;
+    flex-direction: column;
+
+    .kangchi_charater {
+      position: relative;
+      @include common.flex-center;
+      margin-top: 7rem;
+      flex-direction: column;
+
+      .kangchi_charater-img {
+        position: relative;
+        z-index: 1;
+        width: 24rem;
+      }
+      .kangchi_floor {
+        width: 35rem;
+        margin-top: -9.3rem;
+        z-index: 0;
+      }
+      .kc_area-name {
+        position: absolute;
+        bottom: 25%;
+        left: 50%;
+        transform: translate(-50%, 100%);
+        z-index: 2;
+        border-radius: 4px;
+        background-color: variable.$color-black-50;
+        padding: variable.$padding-xsmall variable.$padding-small;
+        span {
+          font-size: variable.$font-size-xsmall;
+          line-height: 100%;
+          letter-spacing: -0.4px;
+          color: variable.$color-white;
+        }
+      }
+    }
+    .kc_area-bubble {
+      width: 28rem;
+
+      font-size: variable.$font-size-base;
+      line-height: 150%;
+      letter-spacing: -0.4px;
+      color: variable.$color-black;
+      padding: variable.$padding-xsmall;
+      border-radius: variable.$radius-small;
+      background-color: variable.$color-white;
+      position: absolute;
+      top: 0;
+      transform: translate(0, -15%);
+      margin-bottom: 16px;
+      &::before {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        transform: translate(-50%, 50%) rotate(45deg);
+        width: 1.6rem;
+        height: 1.6rem;
+        background-color: variable.$color-white;
+      }
+    }
+  }
+}
+.buttons_wrap {
+  position: absolute;
+  container-type: inline-size;
+  bottom: 0;
+  left: 50%;
+  transform: translate(-50%, 0%);
+  width: 37.4rem;
+
+  ul {
+    display: flex;
+    gap: variable.$gap-medium;
+    box-shadow: 0 0 40px 0 rgba(0, 0, 0, 0.25);
+    width: 100%;
+    background-color: variable.$color-primary;
+    border-top-left-radius: variable.$radius-medium;
+    padding: variable.$padding-regular variable.$padding-2xl;
+    border-top-right-radius: variable.$radius-medium;
+  }
+  .bottom_botton-list {
+    button {
+      all: unset;
+      cursor: pointer;
+      @include common.flex-center;
+      flex-direction: column;
+      gap: variable.$gap-small;
+
+      img {
+        width: 4rem;
+      }
+      span {
+        font-size: variable.$font-size-base;
+        color: variable.$color-white;
+        letter-spacing: -0.4px;
+        line-height: 2.2rem;
+        font-weight: 400;
+      }
+    }
+  }
+}
+.giftbox {
+  position: absolute;
+  width: 24rem;
+  max-width: 28rem;
+  right: -26rem;
+  bottom: -12rem;
+  transform: translate(-50%, 0);
+  z-index: 2;
+  width: 24rem;
+}

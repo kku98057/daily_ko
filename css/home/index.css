@@ -1,0 +1,308 @@
+header {
+  width: 100%;
+  height: 48px;
+}
+header .container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-content: space-between;
+  padding-inline: 1.6rem;
+  padding-block: 0.8rem;
+}
+
+.header_logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+}
+.header_logo img {
+  width: 3.2rem;
+}
+.header_logo span {
+  font-weight: 700;
+  font-size: 1.6rem;
+  letter-spacing: -0.4px;
+  line-height: 100%;
+}
+
+.header_alert {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+}
+.header_alert .alert_list {
+  position: relative;
+  width: 3.2rem;
+  height: 3.2rem;
+}
+.header_alert .alert_list button {
+  all: unset;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+.header_alert .alert_list .alert_list-image {
+  width: 100%;
+}
+.header_alert .alert_list .alert_list-count {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border-radius: 50rem;
+  background-color: #fc4c4e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 8px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 100%;
+  top: 0;
+  right: 0;
+}
+.header_alert .alert_list.hidden .alert_list-count {
+  display: none;
+}
+
+.home {
+  overflow: hidden;
+  background: url("../../assets/image/bg.jpg") no-repeat center center;
+  background-size: cover;
+  min-height: calc(100dvh - 48px);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+.home .container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+}
+.home .point {
+  position: absolute;
+  top: 2.1rem;
+  left: 3.3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  background-color: #fff;
+  border-radius: 50rem;
+  padding: 0.9rem 1rem;
+}
+.home .point .point_img {
+  width: 2.2rem;
+}
+.home .point span {
+  font-size: 1.8rem;
+  line-height: 100%;
+  color: #222222;
+}
+
+.timer {
+  position: absolute;
+  top: 3.2rem;
+  right: 3.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 0.8rem;
+}
+.timer .timer_msg {
+  padding: 0.8rem 1.6rem;
+  border-radius: 0.5rem;
+  background-color: #fff;
+  font-size: 1.4rem;
+}
+.timer .timer_img {
+  width: 12rem;
+}
+
+.contents {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  container-type: inline-size;
+  width: 58.5%;
+  max-width: 702px;
+}
+@media (max-width: 1201px) {
+  .contents {
+    width: calc(100vw - 32px);
+  }
+}
+
+.kc_area {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  z-index: 0;
+}
+.kc_area .group_button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  gap: 0.8rem;
+  border-radius: 3.2rem;
+  background-color: #fff;
+  width: 17.6rem;
+  aspect-ratio: 1/1;
+  margin-top: -5.2rem;
+  min-width: 17.6rem;
+  box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.25);
+}
+.kc_area .group_button .group_button-img {
+  width: 6.4rem;
+}
+.kc_area .group_button h3 {
+  font-size: 1.8rem;
+  line-height: 100%;
+  letter-spacing: -0.4px;
+  color: #222222;
+  font-weight: bold;
+}
+.kc_area .group_button .badge {
+  border-radius: 50rem;
+  padding: 0.8rem 1.6rem;
+  width: 6.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #299282;
+  color: #fff;
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translate(-50%, 50%);
+  font-size: 2.4rem;
+  font-weight: bold;
+  line-height: 100%;
+  letter-spacing: -0.4px;
+}
+.kc_area .kc_area-kangchi {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.kc_area .kc_area-kangchi .kangchi_charater {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 7rem;
+  flex-direction: column;
+}
+.kc_area .kc_area-kangchi .kangchi_charater .kangchi_charater-img {
+  position: relative;
+  z-index: 1;
+  width: 24rem;
+}
+.kc_area .kc_area-kangchi .kangchi_charater .kangchi_floor {
+  width: 35rem;
+  margin-top: -9.3rem;
+  z-index: 0;
+}
+.kc_area .kc_area-kangchi .kangchi_charater .kc_area-name {
+  position: absolute;
+  bottom: 25%;
+  left: 50%;
+  transform: translate(-50%, 100%);
+  z-index: 2;
+  border-radius: 4px;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 0.8rem 1.6rem;
+}
+.kc_area .kc_area-kangchi .kangchi_charater .kc_area-name span {
+  font-size: 1.4rem;
+  line-height: 100%;
+  letter-spacing: -0.4px;
+  color: #fff;
+}
+.kc_area .kc_area-kangchi .kc_area-bubble {
+  width: 28rem;
+  font-size: 1.6rem;
+  line-height: 150%;
+  letter-spacing: -0.4px;
+  color: #000000;
+  padding: 0.8rem;
+  border-radius: 0.8rem;
+  background-color: #fff;
+  position: absolute;
+  top: 0;
+  transform: translate(0, -15%);
+  margin-bottom: 16px;
+}
+.kc_area .kc_area-kangchi .kc_area-bubble::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translate(-50%, 50%) rotate(45deg);
+  width: 1.6rem;
+  height: 1.6rem;
+  background-color: #fff;
+}
+
+.buttons_wrap {
+  position: absolute;
+  container-type: inline-size;
+  bottom: 0;
+  left: 50%;
+  transform: translate(-50%, 0%);
+  width: 37.4rem;
+}
+.buttons_wrap ul {
+  display: flex;
+  gap: 2.4rem;
+  box-shadow: 0 0 40px 0 rgba(0, 0, 0, 0.25);
+  width: 100%;
+  background-color: #2698eb;
+  border-top-left-radius: 2.4rem;
+  padding: 1.6rem 6.4rem;
+  border-top-right-radius: 2.4rem;
+}
+.buttons_wrap .bottom_botton-list button {
+  all: unset;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+.buttons_wrap .bottom_botton-list button img {
+  width: 4rem;
+}
+.buttons_wrap .bottom_botton-list button span {
+  font-size: 1.6rem;
+  color: #fff;
+  letter-spacing: -0.4px;
+  line-height: 2.2rem;
+  font-weight: 400;
+}
+
+.giftbox {
+  position: absolute;
+  width: 24rem;
+  max-width: 28rem;
+  right: -26rem;
+  bottom: -12rem;
+  transform: translate(-50%, 0);
+  z-index: 2;
+  width: 24rem;
+}
+
+/*# sourceMappingURL=index.css.map */

@@ -1,0 +1,19 @@
+@use "variable";
+
+// mixin
+@mixin flex-center() {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+@mixin media($point) {
+  @media (max-width: map-get(variable.$breakpoints,$point)) {
+    @content;
+  }
+}
+// mixin
+@mixin flex-center() {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

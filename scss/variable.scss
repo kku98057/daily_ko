@@ -1,0 +1,42 @@
+// colors
+$color-success-dark: #299282;
+$color-primary: #2698eb;
+$color-white: #fff;
+$color-red: #fc4c4e;
+$grayscale-black: #222222;
+$color-black: #000000;
+$color-black-50: rgba(0, 0, 0, 0.5);
+
+// padding
+$padding-2xl: 6.4rem;
+$padding-xl: 4.8rem;
+$padding-large: 3.2rem;
+$padding-medium: 2rem;
+$padding-regular: 1.6rem;
+$padding-small: 1.6rem;
+$padding-xsmall: 0.8rem;
+
+//border-radius
+$radius-arounded: 50rem;
+$radius-large: 3.2rem;
+$radius-medium: 2.4rem;
+$radius-small: 0.8rem;
+$radius-xsmall: 0.5rem;
+
+// gap
+$gap-medium: 2.4rem;
+$gap-small: 0.8rem;
+
+// font-size
+$font-size-large: 2.4rem;
+$font-size-medium: 1.8rem;
+$font-size-base: 1.6rem;
+$font-size-xsmall: 1.4rem;
+$font-size-xxsmall: 0.8rem;
+
+$breakpoints: (
+  sm: 481px,
+  md: 769px,
+  lg: 1201px,
+  xl: 1441px,
+);

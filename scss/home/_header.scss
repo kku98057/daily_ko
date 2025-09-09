@@ -1,0 +1,74 @@
+@use "../variable";
+@use "../common";
+header {
+  width: 100%;
+  height: 48px;
+
+  .container {
+    width: 100%;
+    height: 100%;
+    @include common.flex-center;
+    justify-content: space-between;
+    padding-inline: variable.$padding-regular;
+    padding-block: variable.$padding-xsmall;
+  }
+}
+
+.header_logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: variable.$padding-xsmall;
+  img {
+    width: 3.2rem;
+  }
+  span {
+    font-weight: 700;
+    font-size: variable.$font-size-base;
+    letter-spacing: -0.4px;
+    line-height: 100%;
+  }
+}
+
+.header_alert {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: variable.$padding-xsmall;
+  .alert_list {
+    position: relative;
+    width: 3.2rem;
+    height: 3.2rem;
+    button {
+      all: unset;
+      width: 100%;
+      height: 100%;
+      cursor: pointer;
+    }
+
+    .alert_list-image {
+      width: 100%;
+    }
+    .alert_list-count {
+      position: absolute;
+      width: 12px;
+      height: 12px;
+      border-radius: variable.$radius-arounded;
+      background-color: variable.$color-red;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 8px;
+      font-weight: 700;
+      color: variable.$color-white;
+      line-height: 100%;
+      top: 0;
+      right: 0;
+    }
+    &.hidden {
+      .alert_list-count {
+        display: none;
+      }
+    }
+  }
+}
